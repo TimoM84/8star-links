@@ -11,3 +11,4 @@ data/*
 .env
 .env.*
 !.env.example
+8star-links-extension*.zip
