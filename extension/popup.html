@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8star Links</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <div class="brand"><img src="icons/icon-48.png" alt=""><div>8star <span>Links</span></div></div>
+  </header>
+
+  <div id="setup" class="hidden">
+    <div class="msg warn" id="setupText"></div>
+    <div class="actions"><button class="primary" id="openOptions" data-i18n="openSettings"></button></div>
+  </div>
+
+  <form id="form" class="hidden" autocomplete="off">
+    <label for="title" data-i18n="labelTitle"></label>
+    <input type="text" id="title" required>
+
+    <label for="url" data-i18n="labelUrl"></label>
+    <input type="url" id="url" required>
+
+    <label for="folder" data-i18n="labelFolder"></label>
+    <select id="folder"></select>
+
+    <div id="dupe" class="msg warn hidden"></div>
+    <div id="status" class="msg hidden"></div>
+
+    <div class="actions">
+      <button type="submit" class="primary" id="save" data-i18n="save"></button>
+    </div>
+  </form>
+
+  <footer>
+    <button class="linkbtn" id="openApp" type="button" data-i18n="openApp"></button>
+    <button class="linkbtn" id="settings" type="button" data-i18n="settings"></button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

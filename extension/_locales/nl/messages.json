@@ -1,0 +1,164 @@
+{
+  "extName": {
+    "message": "8star Links"
+  },
+  "extDescription": {
+    "message": "Sla de huidige pagina of een link met één klik op in je eigen 8star Links-server."
+  },
+  "actionTitle": {
+    "message": "Opslaan in 8star Links"
+  },
+  "cmdOpenPopup": {
+    "message": "Popup openen om de huidige pagina op te slaan"
+  },
+  "menuSavePage": {
+    "message": "Pagina opslaan in 8star Links"
+  },
+  "menuSaveLink": {
+    "message": "Link opslaan in 8star Links"
+  },
+  "actionSaved": {
+    "message": "Opgeslagen: $1"
+  },
+  "actionFailed": {
+    "message": "Opslaan mislukt: $1"
+  },
+  "topLevel": {
+    "message": "Bovenste niveau"
+  },
+  "errNoServer": {
+    "message": "Nog geen server ingesteld. Open de instellingen van de extensie."
+  },
+  "errNoPermission": {
+    "message": "Geen toestemming voor deze server. Sla de server opnieuw op in de instellingen."
+  },
+  "errUnreachable": {
+    "message": "Server niet bereikbaar: $1"
+  },
+  "errDenied": {
+    "message": "Toegang geweigerd door de server of reverse proxy. Controleer gebruikersnaam/wachtwoord of log eerst in via de browser."
+  },
+  "errNotJson": {
+    "message": "Server gaf geen JSON terug. Zit er een loginpagina (Authentik/Authelia) voor? Open 8star Links eenmaal in de browser om in te loggen."
+  },
+  "errStatus": {
+    "message": "Fout $1"
+  },
+  "setupNeeded": {
+    "message": "Stel eerst je 8star Links-server in."
+  },
+  "setupNoPermission": {
+    "message": "De extensie heeft nog geen toestemming voor je server. Sla de server opnieuw op in de instellingen."
+  },
+  "openSettings": {
+    "message": "Instellingen openen"
+  },
+  "labelTitle": {
+    "message": "Titel"
+  },
+  "labelUrl": {
+    "message": "Webadres"
+  },
+  "labelFolder": {
+    "message": "Map"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "openApp": {
+    "message": "8star Links openen"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "notWebPage": {
+    "message": "Deze pagina is geen gewone webpagina (http/https) en kan niet worden opgeslagen."
+  },
+  "duplicate": {
+    "message": "Deze link staat al in: $1. Opslaan maakt een extra exemplaar."
+  },
+  "invalidUrl": {
+    "message": "Vul een geldig webadres in (http of https)."
+  },
+  "saving": {
+    "message": "Opslaan…"
+  },
+  "savedIn": {
+    "message": "Opgeslagen in $1 ✓"
+  },
+  "optionsTitle": {
+    "message": "8star Links – instellingen"
+  },
+  "optionsSuffix": {
+    "message": "– instellingen"
+  },
+  "serverHeading": {
+    "message": "Server"
+  },
+  "serverHelp": {
+    "message": "Het adres waarop je 8star Links draait, bijvoorbeeld"
+  },
+  "or": {
+    "message": "of"
+  },
+  "serverUrlLabel": {
+    "message": "Server-URL"
+  },
+  "saveAndTest": {
+    "message": "Opslaan & testen"
+  },
+  "invalidAddress": {
+    "message": "Dit is geen geldig adres."
+  },
+  "permissionRefused": {
+    "message": "Zonder toestemming voor deze server kan de extensie niets opslaan."
+  },
+  "testing": {
+    "message": "Verbinding testen…"
+  },
+  "connected": {
+    "message": "Verbonden met 8star Links$1 ✓"
+  },
+  "unexpectedHealth": {
+    "message": "Onverwacht antwoord van /api/health"
+  },
+  "permissionMissing": {
+    "message": "Toestemming voor deze server ontbreekt. Klik op ‘Opslaan & testen’."
+  },
+  "folderHeading": {
+    "message": "Standaardmap"
+  },
+  "folderHelp": {
+    "message": "Hier komen links terecht via het rechtermuisknopmenu, en deze map staat vooraf geselecteerd in de popup."
+  },
+  "refresh": {
+    "message": "Vernieuwen"
+  },
+  "rememberLast": {
+    "message": "In de popup de laatst gebruikte map onthouden"
+  },
+  "folderSaved": {
+    "message": "Standaardmap opgeslagen ✓"
+  },
+  "authHeading": {
+    "message": "Beveiliging (optioneel)"
+  },
+  "authHelp": {
+    "message": "8star Links heeft zelf geen login. Staat er een Basic-auth access list voor (bijv. in Nginx Proxy Manager), vul die dan hier in. Bij Authentik/Authelia: laat leeg en log één keer in via de browser; de extensie stuurt de cookies mee."
+  },
+  "username": {
+    "message": "Gebruikersnaam"
+  },
+  "password": {
+    "message": "Wachtwoord"
+  },
+  "savedOk": {
+    "message": "Opgeslagen ✓"
+  },
+  "shortcutLabel": {
+    "message": "Sneltoets voor de popup:"
+  },
+  "shortcutNote": {
+    "message": "(aan te passen in de sneltoetsinstellingen van je browser)."
+  }
+}

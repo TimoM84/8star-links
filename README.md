@@ -23,6 +23,7 @@ Built with Node.js, Express, and SQLite.
 - Responsive desktop and mobile interface
 - Docker and Portainer support
 - No external database required
+- Browser extension for Chrome, Firefox and Firefox for Android
 
 ## Screenshots
 
@@ -54,6 +55,16 @@ Edit layout always switches off again when the page is reloaded. Items can be mo
 ### Import, export and backups
 
 ![Settings menu with import, export and backup options](docs/screenshots/settings-menu.jpg)
+
+## Browser extension
+
+Save the current page or any link to your server from the toolbar or the right-click menu. The [`extension/`](extension/) folder contains one extension for **Chrome/Edge/Brave**, **Firefox** and **Firefox for Android**. It has nested folder selection, duplicate detection, a default folder and an English and Dutch interface.
+
+| Popup | Settings |
+| --- | --- |
+| ![Browser extension popup](docs/screenshots/extension-popup.jpg) | ![Browser extension settings](docs/screenshots/extension-settings.jpg) |
+
+Download the zip from the latest [release](https://github.com/TimoM84/8star-links/releases). See [extension/README.md](extension/README.md) for installation and Firefox signing.
 
 ## Quick start
 

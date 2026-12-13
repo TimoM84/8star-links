@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8star Links – settings</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <main class="options">
+    <div class="brand"><img src="icons/icon-48.png" alt=""><div>8star <span>Links</span> <span class="suffix" data-i18n="optionsSuffix"></span></div></div>
+
+    <section class="card">
+      <h2 data-i18n="serverHeading"></h2>
+      <p class="muted"><span data-i18n="serverHelp"></span> <code>https://links.example.com</code> <span data-i18n="or"></span> <code>http://192.168.1.10:3080</code>.</p>
+      <form id="serverForm" autocomplete="off">
+        <label for="serverUrl" data-i18n="serverUrlLabel"></label>
+        <div class="row">
+          <input type="text" id="serverUrl" class="grow" spellcheck="false" required>
+          <button type="submit" class="primary" data-i18n="saveAndTest"></button>
+        </div>
+      </form>
+      <div id="serverStatus" class="msg hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="folderHeading"></h2>
+      <p class="muted" data-i18n="folderHelp"></p>
+      <label for="defaultFolder" data-i18n="labelFolder"></label>
+      <div class="row">
+        <select id="defaultFolder" class="grow" disabled></select>
+        <button type="button" id="reloadFolders" data-i18n="refresh"></button>
+      </div>
+      <label class="check"><input type="checkbox" id="rememberLast"> <span data-i18n="rememberLast"></span></label>
+      <div id="folderStatus" class="msg hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="authHeading"></h2>
+      <p class="muted" data-i18n="authHelp"></p>
+      <form id="authForm" autocomplete="off">
+        <label for="authUser" data-i18n="username"></label>
+        <input type="text" id="authUser" spellcheck="false">
+        <label for="authPass" data-i18n="password"></label>
+        <input type="password" id="authPass">
+        <div class="actions"><button type="submit" data-i18n="save"></button></div>
+      </form>
+      <div id="authStatus" class="msg hidden"></div>
+    </section>
+
+    <p class="muted hint"><span data-i18n="shortcutLabel"></span> <b>Alt+Shift+L</b> <span data-i18n="shortcutNote"></span></p>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

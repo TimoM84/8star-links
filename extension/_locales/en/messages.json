@@ -1,0 +1,164 @@
+{
+  "extName": {
+    "message": "8star Links"
+  },
+  "extDescription": {
+    "message": "Save the current page or any link to your own 8star Links server in one click."
+  },
+  "actionTitle": {
+    "message": "Save to 8star Links"
+  },
+  "cmdOpenPopup": {
+    "message": "Open the popup to save the current page"
+  },
+  "menuSavePage": {
+    "message": "Save page to 8star Links"
+  },
+  "menuSaveLink": {
+    "message": "Save link to 8star Links"
+  },
+  "actionSaved": {
+    "message": "Saved: $1"
+  },
+  "actionFailed": {
+    "message": "Saving failed: $1"
+  },
+  "topLevel": {
+    "message": "Top level"
+  },
+  "errNoServer": {
+    "message": "No server configured yet. Open the extension settings."
+  },
+  "errNoPermission": {
+    "message": "No permission for this server. Save the server again in the settings."
+  },
+  "errUnreachable": {
+    "message": "Server unreachable: $1"
+  },
+  "errDenied": {
+    "message": "Access denied by the server or reverse proxy. Check the username and password, or sign in through the browser first."
+  },
+  "errNotJson": {
+    "message": "The server didn't return JSON. Is there a sign-in page (Authentik/Authelia) in front of it? Open 8star Links in the browser once to sign in."
+  },
+  "errStatus": {
+    "message": "Error $1"
+  },
+  "setupNeeded": {
+    "message": "Set up your 8star Links server first."
+  },
+  "setupNoPermission": {
+    "message": "The extension doesn't have permission for your server yet. Save the server again in the settings."
+  },
+  "openSettings": {
+    "message": "Open settings"
+  },
+  "labelTitle": {
+    "message": "Title"
+  },
+  "labelUrl": {
+    "message": "Web address"
+  },
+  "labelFolder": {
+    "message": "Folder"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "openApp": {
+    "message": "Open 8star Links"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "notWebPage": {
+    "message": "This isn't a regular web page (http/https), so it can't be saved."
+  },
+  "duplicate": {
+    "message": "This link is already in: $1. Saving adds another copy."
+  },
+  "invalidUrl": {
+    "message": "Enter a valid web address (http or https)."
+  },
+  "saving": {
+    "message": "Saving…"
+  },
+  "savedIn": {
+    "message": "Saved to $1 ✓"
+  },
+  "optionsTitle": {
+    "message": "8star Links – settings"
+  },
+  "optionsSuffix": {
+    "message": "– settings"
+  },
+  "serverHeading": {
+    "message": "Server"
+  },
+  "serverHelp": {
+    "message": "The address where 8star Links runs, for example"
+  },
+  "or": {
+    "message": "or"
+  },
+  "serverUrlLabel": {
+    "message": "Server URL"
+  },
+  "saveAndTest": {
+    "message": "Save & test"
+  },
+  "invalidAddress": {
+    "message": "That isn't a valid address."
+  },
+  "permissionRefused": {
+    "message": "Without permission for this server the extension can't save anything."
+  },
+  "testing": {
+    "message": "Testing connection…"
+  },
+  "connected": {
+    "message": "Connected to 8star Links$1 ✓"
+  },
+  "unexpectedHealth": {
+    "message": "Unexpected response from /api/health"
+  },
+  "permissionMissing": {
+    "message": "Permission for this server is missing. Click ‘Save & test’."
+  },
+  "folderHeading": {
+    "message": "Default folder"
+  },
+  "folderHelp": {
+    "message": "Links saved from the right-click menu go here, and this folder is preselected in the popup."
+  },
+  "refresh": {
+    "message": "Refresh"
+  },
+  "rememberLast": {
+    "message": "Remember the last used folder in the popup"
+  },
+  "folderSaved": {
+    "message": "Default folder saved ✓"
+  },
+  "authHeading": {
+    "message": "Security (optional)"
+  },
+  "authHelp": {
+    "message": "8star Links has no sign-in of its own. If a Basic auth access list protects it (for example in Nginx Proxy Manager), enter those credentials here. With Authentik or Authelia, leave this empty and sign in once through the browser; the extension sends your cookies along."
+  },
+  "username": {
+    "message": "Username"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "savedOk": {
+    "message": "Saved ✓"
+  },
+  "shortcutLabel": {
+    "message": "Popup shortcut:"
+  },
+  "shortcutNote": {
+    "message": "(you can change it in your browser's keyboard shortcut settings)."
+  }
+}
